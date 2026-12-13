@@ -2,8 +2,6 @@
   <a href="https://vertaware.com"><img src="./vertaware-logo.svg" alt="Vertaware" width="240"></a>
 </p>
 
-<h1 align="center">Vertaware</h1>
-
 <p align="center"><strong>Your business challenges. Our engineering expertise.</strong></p>
 
 Vertaware is a US-based, founder-led software engineering company. We help growing businesses solve operational challenges, improve the systems they depend on, and build software around the way they work.
