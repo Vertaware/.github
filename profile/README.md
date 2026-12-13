@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vertaware.com"><img src="https://vertaware.com/logo-512.png" alt="Vertaware" width="96"></a>
+  <a href="https://vertaware.com"><img src="https://vertaware.com/logo-512.png" alt="Vertaware" width="260"></a>
 </p>
 
 <h1 align="center">Vertaware</h1>
